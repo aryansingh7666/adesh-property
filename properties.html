@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Adesh Property - All Properties in Mira Road and Bhayandar.">
+  <title>All Properties | Adesh Property</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="brand-unit">
+      <svg class="logo-1-svg" width="44" height="44" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+        <polygon points="35,10 95,10 80,30 20,30" fill="#6B7C3A" />
+        <rect x="30" y="38" width="26" height="26" rx="3" fill="#2E7BC4" />
+        <rect x="62" y="38" width="26" height="26" rx="3" fill="#2E7BC4" />
+        <rect x="30" y="70" width="26" height="26" rx="3" fill="#2E7BC4" />
+        <rect x="62" y="70" width="26" height="26" rx="3" fill="#D94040" />
+        <polygon points="40,102 100,102 85,122 25,122" transform="translate(0, -14)" fill="#D94040" />
+      </svg>
+      <div class="brand-text">
+        <span class="brand-title">ADESH PROPERTY</span>
+        <span class="brand-subtitle">BUY • RENT • SELL</span>
+      </div>
+    </a>
+
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="properties.html" class="active">Properties</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="https://wa.me/917715055948" class="whatsapp-circle" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+      <a href="tel:917718011640" class="btn btn-navy-outline">
+        <i class="fas fa-phone-alt"></i> CALL
+      </a>
+      <a href="contact.html" class="btn btn-gold">GET FREE ADVICE</a>
+    </div>
+
+    <button class="hamburger" aria-label="Open Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile Overlay Menu -->
+  <div class="mobile-overlay">
+    <button class="close-btn">&times;</button>
+    <a href="index.html">HOME</a>
+    <a href="properties.html">PROPERTIES</a>
+    <a href="about.html">ABOUT</a>
+    <a href="contact.html">CONTACT</a>
+  </div>
+
+  <!-- Hero Header -->
+  <section class="properties-page-hero">
+    <div class="properties-hero-content">
+      <div class="properties-breadcrumb">Home / Properties</div>
+      <h1 class="properties-title">All Properties</h1>
+      <p class="properties-subtext">Verified listings across Mira Road and Bhayandar</p>
+    </div>
+    <div class="properties-hero-wave"></div>
+  </section>
+
+  <!-- Search System -->
+  <div class="properties-search-card">
+    <div class="search-input-wrapper">
+      <input type="text" class="search-input-text" placeholder="Search by property name, location, BHK or budget...">
+      <svg class="search-icon-svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A96E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+    </div>
+    <div class="search-filters-row">
+      <select class="search-dropdown">
+        <option>Location</option>
+        <option>Any Location</option>
+        <option>Mira Road East</option>
+        <option>Mira Road West</option>
+        <option>Bhayandar East</option>
+        <option>Bhayandar West</option>
+        <option>Vikramgad</option>
+        <option>Ramdev Park</option>
+        <option>Beverly Park</option>
+        <option>Shanti Nagar</option>
+        <option>Golden Nest</option>
+        <option>Kashimira</option>
+      </select>
+      <select class="search-dropdown">
+        <option>Property Type</option>
+        <option>Any Type</option>
+        <option>1 BHK</option>
+        <option>2 BHK</option>
+        <option>3 BHK</option>
+        <option>4 BHK</option>
+        <option>Villa</option>
+        <option>Shop or Office</option>
+        <option>Commercial</option>
+      </select>
+      <select class="search-dropdown">
+        <option>Budget</option>
+        <option>Any Budget</option>
+        <option>Under ₹50 Lac</option>
+        <option>₹50 Lac - ₹80 Lac</option>
+        <option>₹80 Lac - ₹1 Cr</option>
+        <option>Above ₹1 Cr</option>
+      </select>
+      <select class="search-dropdown">
+        <option>Purpose</option>
+        <option>Buy</option>
+        <option>Rent</option>
+        <option>Sell</option>
+      </select>
+      <button class="search-btn-gold">SEARCH</button>
+      <a href="#" class="search-clear-link">Clear Filters</a>
+    </div>
+  </div>
+
+  <!-- Results Header -->
+  <div class="properties-results-header">
+    <div class="results-count">Showing 12 Properties</div>
+    <div class="results-sort">
+      Sort by: 
+      <select class="sort-dropdown">
+        <option>Latest</option>
+        <option>Price: Low to High</option>
+        <option>Price: High to Low</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Property Cards Grid -->
+  <div class="properties-grid">
+    <!-- Card 1 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=80')">
+        <div class="prop-badge badge-ready">READY TO MOVE</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Shree Ganesh Apartment</div>
+        <div class="prop-location">📍 Mira Road East, Ramdev Park</div>
+        <div class="prop-price">₹45 Lac <span class="onwards">onwards</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 2 BHK &nbsp;|&nbsp; 📐 850 sq.ft &nbsp;|&nbsp; 🏢 5th Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Shree Ganesh Apartment', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 2 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80')">
+        <div class="prop-badge badge-hot pulse-anim">HOT DEAL</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Vikramgad Heights</div>
+        <div class="prop-location">📍 Mira Road East</div>
+        <div class="prop-price">₹75 Lac <span class="onwards">onwards</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 3 BHK &nbsp;|&nbsp; 📐 1250 sq.ft &nbsp;|&nbsp; 🏢 8th Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Vikramgad Heights', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 3 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80')">
+        <div class="prop-badge badge-ready">READY TO MOVE</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Ramdev Park Flat</div>
+        <div class="prop-location">📍 Mira Road East</div>
+        <div class="prop-price">₹38 Lac <span class="onwards">onwards</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 1 BHK &nbsp;|&nbsp; 📐 580 sq.ft &nbsp;|&nbsp; 🏢 3rd Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Ramdev Park Flat', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 4 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=600&q=80')">
+        <div class="prop-badge badge-new">NEW LAUNCH</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">SVP Nagar Towers</div>
+        <div class="prop-location">📍 Mira Road East</div>
+        <div class="prop-price">₹92 Lac <span class="onwards">onwards</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 3 BHK &nbsp;|&nbsp; 📐 1400 sq.ft &nbsp;|&nbsp; 🏢 10th Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in SVP Nagar Towers', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 5 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80')">
+        <div class="prop-badge badge-under">UNDER CONSTRUCTION</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Bhayandar Heights</div>
+        <div class="prop-location">📍 Bhayandar West</div>
+        <div class="prop-price">₹55 Lac <span class="onwards">onwards</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 2 BHK &nbsp;|&nbsp; 📐 950 sq.ft &nbsp;|&nbsp; 🏢 6th Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Bhayandar Heights', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 6 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?w=600&q=80')">
+        <div class="prop-badge badge-ready">READY TO MOVE</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Green Valley Apartment</div>
+        <div class="prop-location">📍 Bhayandar East</div>
+        <div class="prop-price">₹1.1 Cr <span class="onwards">onwards</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 4 BHK &nbsp;|&nbsp; 📐 1600 sq.ft &nbsp;|&nbsp; 🏢 12th Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Green Valley Apartment', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 7 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1583608205776-bfd35f0d9f83?w=600&q=80')">
+        <div class="prop-badge badge-rent">FOR RENT</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Om Sai Residency</div>
+        <div class="prop-location">📍 Bhayandar West</div>
+        <div class="prop-price">₹28,000<span class="onwards">/month</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 3 BHK &nbsp;|&nbsp; 📐 1100 sq.ft &nbsp;|&nbsp; 🏢 4th Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Om Sai Residency', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 8 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1502672260266-1c1c24240f57?w=600&q=80')">
+        <div class="prop-badge badge-rent">FOR RENT</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Shanti Nagar Flat</div>
+        <div class="prop-location">📍 Mira Road East</div>
+        <div class="prop-price">₹18,000<span class="onwards">/month</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 2 BHK &nbsp;|&nbsp; 📐 780 sq.ft &nbsp;|&nbsp; 🏢 2nd Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Shanti Nagar Flat', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 9 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1600607687644-aac4c1566905?w=600&q=80')">
+        <div class="prop-badge badge-rent">FOR RENT</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Laxmi Apartment</div>
+        <div class="prop-location">📍 Mira Road West</div>
+        <div class="prop-price">₹12,000<span class="onwards">/month</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 1 BHK &nbsp;|&nbsp; 📐 520 sq.ft &nbsp;|&nbsp; 🏢 1st Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Laxmi Apartment', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 10 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80')">
+        <div class="prop-badge badge-hot pulse-anim">IMMEDIATE SALE</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Corner Flat Mira Road</div>
+        <div class="prop-location">📍 Mira Road East</div>
+        <div class="prop-price">₹62 Lac <span class="onwards">onwards</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 3 BHK &nbsp;|&nbsp; 📐 1150 sq.ft &nbsp;|&nbsp; 🏢 7th Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Corner Flat Mira Road', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 11 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80')">
+        <div class="prop-badge badge-ready">READY TO MOVE</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Ground Floor Shop</div>
+        <div class="prop-location">📍 Mira Road East</div>
+        <div class="prop-price">₹45 Lac <span class="onwards">onwards</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🏢 Commercial &nbsp;|&nbsp; 📐 400 sq.ft &nbsp;|&nbsp; 🏢 Ground Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Ground Floor Shop', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+    <!-- Card 12 -->
+    <div class="prop-card" onclick="window.location.href='property-detail.html'">
+      <div class="prop-card-image" style="background-image: url('https://images.unsplash.com/photo-1600566753086-00f18efc2291?w=600&q=80')">
+        <div class="prop-badge badge-ready">READY TO MOVE</div>
+        <div class="prop-heart"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg></div>
+        <div class="prop-img-gradient"></div>
+      </div>
+      <div class="prop-card-body">
+        <div class="prop-name">Beverly Park 2BHK Resale</div>
+        <div class="prop-location">📍 Bhayandar West</div>
+        <div class="prop-price">₹42 Lac <span class="onwards">onwards</span></div>
+        <div class="prop-divider"></div>
+        <div class="prop-details">🛏 2 BHK &nbsp;|&nbsp; 📐 820 sq.ft &nbsp;|&nbsp; 🏢 4th Floor</div>
+        <div class="prop-actions">
+          <button class="btn-prop-call" onclick="event.stopPropagation(); window.location.href='tel:917718011640'">CALL NOW</button>
+          <button class="btn-prop-enquire" onclick="event.stopPropagation(); window.open('https://wa.me/917715055948?text=I am interested in Beverly Park 2BHK Resale', '_blank')">ENQUIRE</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Pagination -->
+  <div class="pagination">
+    <a href="#" class="page-num active">1</a>
+    <a href="#" class="page-num">2</a>
+    <a href="#" class="page-num">3</a>
+  </div>
+
+  <!-- NEW FOOTER -->
+  <footer class="new-footer">
+    <!-- Logo 2 Watermark -->
+    <svg class="new-footer-watermark" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M 80 15 L 100 42 L 100 85 L 60 85 L 60 42 Z" fill="white" />
+      <rect x="15" y="55" width="45" height="10" fill="white" />
+      <circle cx="15" cy="60" r="10" fill="white" />
+      <circle cx="15" cy="60" r="5" fill="#0B1F35" />
+      <rect x="30" y="65" width="6" height="12" fill="white" />
+      <rect x="42" y="65" width="6" height="8" fill="white" />
+    </svg>
+
+    <div class="new-footer-top">
+      <div class="new-footer-left">
+        <svg class="new-footer-logo1" height="48" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M 50 10 L 90 90 L 10 90 Z" fill="white" />
+          <path d="M 50 30 L 75 80 L 25 80 Z" fill="#0B1F35" />
+          <rect x="40" y="50" width="20" height="10" fill="white" />
+        </svg>
+        <h3 class="new-footer-brand">ADESH PROPERTY</h3>
+        <span class="new-footer-sub">Buy &bull; Rent &bull; Sell</span>
+        <div class="new-footer-om">
+          <span class="om">ॐ</span>
+          <span class="shree">|| Shree Ganeshay Namah || Jai Gurudev ||</span>
+        </div>
+      </div>
+      
+      <div class="new-footer-middle">
+        <div class="new-footer-col">
+          <h5>PROPERTIES</h5>
+          <ul>
+            <li><a href="#">Buy</a></li>
+            <li><a href="#">Rent</a></li>
+            <li><a href="#">Sell</a></li>
+            <li><a href="#">New Listings</a></li>
+            <li><a href="#">All Properties</a></li>
+          </ul>
+        </div>
+        <div class="new-footer-col">
+          <h5>COMPANY</h5>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">Our Consultant</a></li>
+            <li><a href="index.html">Reviews</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="new-footer-col">
+          <h5>SUPPORT</h5>
+          <ul>
+            <li><a href="https://wa.me/917715055948">WhatsApp</a></li>
+            <li><a href="tel:917718011640">Call Us</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">RERA Info</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="new-footer-right">
+        <h5>CONTACT US</h5>
+        <div class="new-footer-phone">77180 11640 / 77150 55948</div>
+        <a href="mailto:adeshproperty15@gmail.com" class="new-footer-email">adeshproperty15@gmail.com</a>
+        <div class="new-footer-address">
+          Shop No. 01, Shiv Pooja Building,<br>
+          Near SVP School, Ramdev Park,<br>
+          Mira Road East, Mumbai 401105
+        </div>
+      </div>
+    </div>
+
+    <div class="new-footer-bottom">
+      <div class="new-footer-copy">&copy; 2024 Adesh Property. All Rights Reserved.</div>
+      <div class="new-footer-stars">⭐⭐⭐⭐⭐ <span class="stars-text">Google 5 Star Rated</span></div>
+      <div class="new-footer-socials">
+        <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a>
+        <a href="#" class="social-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NEW FLOATING WHATSAPP -->
+  <div class="new-floating-wa">
+    <div class="new-wa-tooltip">Chat with us!</div>
+    <a href="https://wa.me/917715055948" target="_blank" class="new-wa-circle">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+    </a>
+  </div>
+
+  <script src="app.js"></script>
+  <script>
+    document.querySelectorAll('.prop-heart').forEach(heart => {
+      heart.addEventListener('click', (e) => {
+        e.stopPropagation();
+        heart.classList.toggle('active');
+        if(heart.classList.contains('active')) {
+          heart.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="#D94040" stroke="#D94040" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>';
+        } else {
+          heart.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>';
+        }
+      });
+    });
+  </script>
+</body>
+</html>
